@@ -4,8 +4,10 @@ info:
   description: API REST en Node.js, Express y PostgreSQL para gestionar autores, publicaciones y comentarios.
   version: 1.0.0
 servers:
+  - url: https://api-miniblog-production-4e3a6270.up.railway.app
+    description: Servidor de Producción (Railway)
   - url: http://localhost:3000
-    description: Servidor local de desarrollo
+    description: Servidor de Desarrollo (Local)
 
 paths:
   /authors:
